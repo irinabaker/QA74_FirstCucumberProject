@@ -17,4 +17,12 @@ public class HomePage extends BasePage{
         assert isElementVisible(title);
         return this;
     }
+
+    @FindBy(css = ".navigation-link:nth-child(6)")
+    WebElement loginLink;
+
+    public LoginPage clickOnLoginLink() {
+        click(loginLink);
+        return new LoginPage(driver);
+    }
 }
